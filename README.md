@@ -211,3 +211,8 @@ cp -r trading-backtest-discipline ~/.codex/skills/
 
 [MIT](LICENSE)。免费包——更完整的版本（runner 模板、数据时间戳
 陷阱、多席位 LLM 评估框架）Petalworks 正在做。
+
+
+## Waitlist
+
+Want launch/update news? [Join the waitlist](https://petalworks.pages.dev/waitlist/?product=other&source=github-trading-backtest-kit) — one welcome email, then only real news. No spam, unsubscribe anytime.
